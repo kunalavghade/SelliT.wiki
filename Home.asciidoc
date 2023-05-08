@@ -27,8 +27,11 @@ following are list the web sections:
 ## Previews
 
 ![Web capture_8-5-2023_13474_localhost](https://user-images.githubusercontent.com/67228832/236773493-8b3afb86-936c-42d2-8eb6-883e677d3bcc.jpeg)
+
 ![Web capture_8-5-2023_134736_localhost](https://user-images.githubusercontent.com/67228832/236773548-2ae94f09-1499-4ccc-bd92-07127cfeeb48.jpeg)
+
 ![Web capture_8-5-2023_134811_localhost](https://user-images.githubusercontent.com/67228832/236773610-e40f9949-ce08-4561-976e-ad737b9a4420.jpeg)
+
 ![Web capture_8-5-2023_134831_localhost](https://user-images.githubusercontent.com/67228832/236773653-21bda4c0-07c3-48b5-b6b6-a8bdfa4e9769.jpeg)
 ![Web capture_8-5-2023_134920_localhost](https://user-images.githubusercontent.com/67228832/236773696-3f06217e-1af5-4c95-ac4c-caf03e0a8346.jpeg)
 
